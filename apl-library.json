@@ -1,0 +1,20 @@
+{
+  "name": "kaldi_decoder",
+  "package": "kaldi_decoder",
+  "version": "1.0.0",
+  "title": "مكتبة kaldi_decoder — مكتبة kaldi_decoder للغة APL للغة APL",
+  "description": "مكتبة kaldi_decoder للغة APL. كلمات عربية للغة APL تلف حزمة kaldi_decoder.",
+  "entry": "kaldi_decoder_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kaldi_decoder"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kaldi_decoder"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kaldi_decoder"
+}
